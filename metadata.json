@@ -1,0 +1,6 @@
+{
+  "name": "Forge UI Studio",
+  "description": "An enterprise-grade, accessible, and themeable React 18 component library styled with Tailwind CSS, built around Radix UI system patterns and interactive token sandbox exploring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
